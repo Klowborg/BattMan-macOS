@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Build output
+build/
+dist/
+*.dmg
+*.app/
+
+# Local backups (git history replaces these)
+Backups/
+
+# Archives and large review media
+*.zip
+Review/**/*.png
+Review/**/*.gif
+
+# Secrets
+.env
+.env.*
+*.pem
+*.p12
+*.key
+
+# Snapshot copy with its own git history
+Review/BattMan-review/
+
+# Local design-review tooling (not part of the app)
+.agents/
+.impeccable/

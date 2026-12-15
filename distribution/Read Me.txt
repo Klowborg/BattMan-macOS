@@ -1,0 +1,32 @@
+BattMan 1.2.1 — Preview
+
+A native menu-bar view of your Mac's battery and power use.
+Requires an Apple silicon Mac (M1 or later), macOS 13 or newer.
+
+Install
+1. Drag BattMan.app onto the Applications shortcut.
+2. Open BattMan from Applications.
+3. Click the battery icon in the menu bar. BattMan has no Dock icon.
+
+Views
+Sources follows power direction between the adapter, battery and Mac.
+Balance shows battery charging on the right and discharge on the left, with arrows showing direction.
+Meters compares measured watts on one shared scale; moving light marks active readings.
+Trend scrolls actual readings over the last minute with elapsed time. History also has a Power tab.
+Choose a view in the app menu > Settings > Animation.
+
+Preview signing status
+This build is ad-hoc signed and has not been notarized by Apple.
+macOS Gatekeeper may block downloaded copies. This is a testing build,
+not the final public/commercial release.
+
+Your data
+Battery history is stored locally in
+~/Library/Application Support/BattMan/battery-history.json
+The app does not control charging. Runtime and health are estimates.
+The app samples power about every five seconds while running and stores
+longer-term history about once per minute. Missing readings stay missing.
+This download includes no personal battery history or preferences.
+
+This package does not configure automatic startup or install a background
+service. Opening at login can be configured separately on the user's Mac.
